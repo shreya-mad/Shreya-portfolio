@@ -1,5 +1,25 @@
 export const projectsData = [
   {
+    title: "Voice of Healthcare Website",
+    role: "Full Stack Developer (team project)",
+    description:
+      "A healthcare media website with news, podcasts, videos, web stories, events, and newsletters, built with a Next.js frontend and a Node.js and PostgreSQL backend.",
+    tech: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Node.js", "Express", "PostgreSQL", "AWS S3"],
+    image: "/projects/voh-website.png",
+    live: "https://vohnetwork.com/",
+    category: "Full Stack",
+  },
+  {
+    title: "HRMS Portal",
+    role: "Full Stack Developer",
+    description:
+      "An internal HR portal with face-verified GPS attendance, leave and work-from-home approvals, payroll with PDF payslips, onboarding, reimbursements, and Excel reports.",
+    tech: ["Next.js", "React.js", "TypeScript", "Node.js", "Express", "Prisma", "PostgreSQL", "TensorFlow.js", "Docker"],
+    image: "/projects/hrms-portal.jpg",
+    live: "https://hrms.voiceofhealthcare.world/",
+    category: "Full Stack",
+  },
+  {
     title: "AI-Powered RAG-CHATBOT",
     role: "Full Stack Developer",
     description:

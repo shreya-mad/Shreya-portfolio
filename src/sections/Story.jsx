@@ -32,6 +32,16 @@ const Story = () => {
         </p>
 
         <p>
+          Currently, at VOH Network Pvt. Ltd., I work on healthcare and
+          business products. These include a full-stack HRMS portal with
+          face-verified GPS attendance, leave, payroll, and onboarding; an
+          AI-powered healthcare research platform built with Python, FastAPI,
+          and Claude on AWS Bedrock; a healthcare CRM; an AI-powered Work
+          Assistant; the company website; and an AI agent that publishes
+          healthcare news.
+        </p>
+
+        <p>
           With experience in modern frameworks, database design, and cloud
           integrations, I thrive on solving complex challenges and turning
           ideas into impactful digital solutions. For me, full-stack

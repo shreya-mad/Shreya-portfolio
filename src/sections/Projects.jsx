@@ -70,12 +70,16 @@ const Projects = () => {
               </div>
 
               <div className="project-actions">
-                <a href={project.code} target="_blank" rel="noreferrer">
-                  <FaGithub /> Code
-                </a>
-                <a href={project.live} target="_blank" rel="noreferrer" className="live">
-                  <FaExternalLinkAlt /> Live Demo
-                </a>
+                {project.code && (
+                  <a href={project.code} target="_blank" rel="noreferrer">
+                    <FaGithub /> Code
+                  </a>
+                )}
+                {project.live && (
+                  <a href={project.live} target="_blank" rel="noreferrer" className="live">
+                    <FaExternalLinkAlt /> Live Demo
+                  </a>
+                )}
               </div>
             </div>
           </div>

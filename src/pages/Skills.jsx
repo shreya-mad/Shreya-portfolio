@@ -7,6 +7,7 @@ const categories = [
   "Frontend",
   "Backend",
   "Database",
+  "AI",
   "DevOps/Cloud",
   "Tools",
   "Languages",
